@@ -1,0 +1,296 @@
+//class Rectngle {
+//private:
+//	double length, width;
+//public:
+//	/*Rectngle()
+//	{
+//		length = 7.0;
+//		width = 8.0;
+//	}*/
+//	Rectngle(double l, double w)
+//	{
+//		length = l;
+//		width = w;
+//	}
+//	void setLen(int l) {
+//		length = l;
+//	}
+//	void setWid(int w) {
+//		length = w;
+//	}
+//	double getLen() {
+//		return length;
+//	}
+//	double getWid() {
+//		return length;
+//	}
+//	double getArea()
+//	{
+//		return length * width;
+//	}
+//	bool isSqure()
+//	{
+//		if (length == width)
+//		{
+//			return true;
+//		}
+//		else
+//		{
+//			return false;
+//		}
+//	}
+//
+//};
+//int main()
+//{
+//	Rectngle r(3,4);
+//	cout << r.getLen();
+//}
+//class Time
+//{
+//private:
+//	int hour;
+//	int min;
+//	int sec;
+//public:
+//	Time()
+//	{
+//		hour = 12;
+//		min = 0;
+//		sec = 0;
+//	}
+//	Time(int h, int m, int s)
+//	{
+//		hour=h;
+//		min=m;
+//		sec=s;
+//	}
+//	void sethour(int h)
+//	{
+//		hour = h;
+//	}
+//	void setmin(int m)
+//	{
+//		min = m;
+//	}
+//	void setsec(int s)
+//	{
+//		sec = s;
+//	}
+//	void setTime(int h, int m, int s)
+//	{
+//		hour = h;
+//		min = m;
+//		sec = s;
+//	}
+//	int gethour()
+//	{
+//		return hour;
+//	}
+//	int getmin()
+//	{
+//		return min;
+//	}
+//	int getsec()
+//	{
+//		return sec;
+//	}
+//	void printTwentyFourHourFormat()
+//	{
+//		cout << hour << ":" << min << ":" << sec << "\n";
+//	}
+//	void printtwelveHourFormat()
+//	{
+//		if (hour > 12)
+//		{
+//			hour = hour % 12;
+//		}
+//		cout << hour << ":" << min << ":" << sec << "\n";
+//	}
+//	void incSec(int = 1)
+//	{
+//		sec = sec + 1;
+//		if (sec > 59)
+//		{
+//			min = min + (sec / 60);
+//			sec = sec % 60;
+//			if (min > 59)
+//			{
+//				hour = hour + (min / 60);
+//				min = min % 60;
+//				if (hour > 24)
+//				{
+//					hour = hour % 24;
+//				}
+//			}
+//		}
+//		cout << hour << ":" << min << ":" << sec << "\n";
+//	}
+//	void incMin(int = 1)
+//	{
+//		min = min + 1;
+//		if (min > 59)
+//		{
+//			hour = hour + (min / 60);
+//			min = min % 60;
+//			if (hour > 24)
+//			{
+//				hour = hour % 24;
+//			}
+//		}
+//		cout << hour << ":" << min << ":" << sec << "\n";
+//	}
+//	void incHour(int = 1)
+//	{
+//		hour = hour + 1;
+//		if (hour > 24)
+//		{
+//			hour = hour % 24;
+//		}
+//		cout << hour << ":" << min << ":" << sec << "\n";
+//	}
+//};
+//int main()
+//{
+//	Time paktime;
+//	int h;
+//	paktime.sethour(14);
+//	paktime.setmin(23);
+//	paktime.setsec(45);
+//	paktime.printTwentyFourHourFormat();
+//	paktime.printtwelveHourFormat();
+//	paktime.incSec();
+//	paktime.incMin();
+//	paktime.incHour();
+//	return 0;
+//}
+//class student
+//{
+//	char rollno[11];
+//	int semester;
+//	char name[100];
+//	float CGPA;
+//public:
+//	void setRollNo(const char* rollnum)
+//	{
+//		int i = 0;
+//		while (i < sizeof(rollno) && rollnum[i] != '\0')
+//		{
+//			rollno[i] = rollnum[i];
+//			i++;
+//		}
+//		rollno[i] = '\0';
+//	}
+//	void setSemester(int sem)
+//	{
+//		semester = sem;
+//	}
+//	void setName(const char* nameOfStudent)
+//	{
+//		int i = 0;
+//		while (i < sizeof(name) && nameOfStudent[i] != '\0')
+//		{
+//			name[i] = nameOfStudent[i];
+//			i++;
+//		}
+//		name[i] = '\0';
+//	}
+//	void setCGPA(float gradePoint)
+//	{
+//		CGPA = gradePoint;
+//	}
+//	const char* getrollno()
+//	{
+//		return rollno;
+//	}
+//	int getSemester()
+//	{
+//		return semester;
+//	}
+//	const char* getName()
+//	{
+//		return name;
+//	}
+//	float getCGPA()
+//	{
+//		return CGPA;
+//	}
+//};
+//int main()
+//{
+//	student SE;
+//	char rollno[11] = "bsef22m031";
+//	int semester = 2;
+//	char name[100] = "Muhammad Mubashir";
+//	float CGPA = 2.66;
+//	SE.setRollNo(rollno);
+//	SE.setSemester(semester);
+//	SE.setName(name);
+//	SE.setCGPA(CGPA);
+//	cout << SE.getrollno() << "\n";
+//	cout << SE.getSemester() << "\n";
+//	cout << SE.getName() << "\n";
+//	cout << SE.getCGPA() << "\n";
+//}
+#include <iostream>
+#include <cstring>
+
+
+class student {
+    char rollno[11]; 
+    int semester;
+    char name[100]; 
+    float CGPA;
+
+public:
+    void setRollNo(const char* rollnum) {
+        strncpy_s(rollno, rollnum, sizeof(rollno) - 1);
+        
+    }
+
+    void setSemester(int sem) {
+        semester = sem;
+    }
+
+    void setName(const char* nameOfStudent) {
+        strncpy_s(name, nameOfStudent, sizeof(name) - 1); 
+       
+    }
+
+    void setCGPA(float gradePoint) {
+        CGPA = gradePoint;
+    }
+
+    const char* getRollNo() {
+        return rollno;
+    }
+
+    int getSemester() {
+        return semester;
+    }
+
+    const char* getName() {
+        return name;
+    }
+
+    float getCGPA() {
+        return CGPA;
+    }
+};
+
+int main() {
+    student SE;
+    const char* rollno = "bsef22m031";
+    int semester = 2;
+    const char* name = "Muhammad Mubashir";
+    float CGPA = 2.66;
+    SE.setRollNo(rollno);
+    SE.setSemester(semester);
+    SE.setName(name);
+    SE.setCGPA(CGPA);
+    std::cout << SE.getRollNo() << "\n";
+    std::cout << SE.getSemester() << "\n";
+    std::cout << SE.getName() << "\n";
+    std::cout << SE.getCGPA() << "\n";
+    return 0;
+}
