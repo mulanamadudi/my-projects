@@ -1,0 +1,62 @@
+#include <iostream>
+using namespace std;
+int getMostLoveableFood(bool servey[5][8] , int n, int m)
+{
+	int serveyvote[8];
+	for (int i = 0; i < m; i++)
+	{
+		int count = 0;
+		for (int j = 0; j < n; j++)
+		{
+			if (servey[j][i])
+			{
+				count = count + 1;
+			}
+		}
+		serveyvote[i] = count;
+	}
+	int largestvote= serveyvote[0];
+	int index = 0;
+	for (int i = 1; i < m; i++)
+	{
+		if (serveyvote[i] > largestvote)
+		{
+			largestvote = serveyvote[i];
+			index = i;
+		}
+	}
+	return index;
+}
+void rotateMatrix(int matrix[3][3], int size)
+{
+	for (int i = 0; i < size; i++)
+	{
+		for (int j = 0; j < size; j++)
+		{
+			int temp = matrix[i][j + 1];
+			matrix[i][j + 1] = matrix[i][j];
+		}
+	}
+}
+int main()
+{
+	/*const int n = 5, m = 8;
+	bool servey[n][m];
+	for (int i = 0; i < n; i++)
+	{
+		for (int j = 0; j < m; j++)
+		{
+			cin >> servey[i][j];
+		}
+	}
+	cout << getMostLoveableFood(servey, n, m);*/
+	const int size =5;
+	int matrix[size][size] ;
+	for (int i = 0; i < size; i++)
+	{
+		for (int j = 0; j < size; j++)
+		{
+			cin >> matrix[i][j];
+		}
+	}
+}
